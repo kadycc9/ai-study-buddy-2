@@ -16,4 +16,5 @@ You can try the app directly on Streamlit here:
 1. **Clone the repository:**
 ```bash
 git clone [https://github.com/kadycc9/ai-study-buddy-2.git](https://github.com/kadycc9/ai-study-buddy-2.git)
-cd ai-study-buddy-2
+
+
